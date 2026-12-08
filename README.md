@@ -31,6 +31,7 @@ mkdocs serve
 ```
 
 Open http://127.0.0.1:8000.
+Web: https://thomasbjornskau.github.io/ssb-dashboard/
 
 ## Editing
 
