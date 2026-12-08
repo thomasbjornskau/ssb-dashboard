@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="60" y="92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#274246" text-anchor="start">Who is the user, and what will they do?</text>
+<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">User task, context and default view for your dashboard</text>
+<line x1="60" y1="160" x2="1860" y2="160" stroke="#cdd3d4" stroke-width="2"/>
+<rect x="1687.5" y="62" width="172.5" height="40" rx="20" fill="#eff8fa" stroke="#c4dddb" stroke-width="1.5"/>
+<text x="1773.75" y="89" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#274246" text-anchor="middle">Worksheet B1</text>
+<text x="60" y="214" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a3f" text-anchor="start">The user</text>
+<rect x="60" y="228" width="650" height="110" rx="8" fill="#fbfbff" stroke="#c3baff" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="74" y="252" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">Role: who are they?</text>
+<text x="74" y="275" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#b9c5c6" text-anchor="start">EXAMPLE</text>
+<text x="74" y="293" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#b9c5c6" text-anchor="start">Statistician in the earnings statistics</text>
+<rect x="726" y="228" width="674" height="110" rx="8" fill="#fbfbff" stroke="#c3baff" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="740" y="252" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">What do they already know? Concepts, figures, tools</text>
+<line x1="740" y1="302.5" x2="1386" y2="302.5" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="740" y1="328.0" x2="1386" y2="328.0" stroke="#dfe5e5" stroke-width="1.2"/>
+<text x="60.0" y="380" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a3f" text-anchor="start">1 The user task</text>
+<rect x="60.0" y="396" width="436.0" height="470" rx="8" fill="#fbfbff" stroke="#c3baff" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="74.0" y="420" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">What should the user find out or do? One verb: find, compare,</text>
+<text x="74.0" y="437" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">discover, follow.</text>
+<text x="74.0" y="460" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#b9c5c6" text-anchor="start">EXAMPLE</text>
+<text x="74.0" y="478" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#b9c5c6" text-anchor="start">Find where the earnings gap is largest</text>
+<line x1="74.0" y1="548.875" x2="482.0" y2="548.875" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="592.75" x2="482.0" y2="592.75" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="636.625" x2="482.0" y2="636.625" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="680.5" x2="482.0" y2="680.5" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="724.375" x2="482.0" y2="724.375" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="768.25" x2="482.0" y2="768.25" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="812.125" x2="482.0" y2="812.125" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="74.0" y1="856.0" x2="482.0" y2="856.0" stroke="#dfe5e5" stroke-width="1.2"/>
+<text x="512.0" y="380" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a3f" text-anchor="start">2 The context</text>
+<rect x="512.0" y="396" width="436.0" height="470" rx="8" fill="#fbfbff" stroke="#c3baff" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="526.0" y="420" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">When, where and how often is it used? On screen or mobile? What</text>
+<text x="526.0" y="437" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">happens afterwards?</text>
+<line x1="526.0" y1="511.25" x2="934.0" y2="511.25" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="560.5" x2="934.0" y2="560.5" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="609.75" x2="934.0" y2="609.75" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="659.0" x2="934.0" y2="659.0" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="708.25" x2="934.0" y2="708.25" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="757.5" x2="934.0" y2="757.5" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="806.75" x2="934.0" y2="806.75" stroke="#dfe5e5" stroke-width="1.2"/>
+<line x1="526.0" y1="856.0" x2="934.0" y2="856.0" stroke="#dfe5e5" stroke-width="1.2"/>
+<text x="964.0" y="380" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a3f" text-anchor="start">3 The default view</text>
+<rect x="964.0" y="396" width="436.0" height="470" rx="8" fill="#fbfbff" stroke="#c3baff" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="978.0" y="420" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#b9c5c6" text-anchor="start">What does the user see before clicking anything? Sketch or write.</text>
+<rect x="1004.0" y="520" width="356.0" height="300" rx="4" fill="none" stroke="#dfe5e5" stroke-width="1.5"/>
+<rect x="1018.0" y="534" width="160" height="10" rx="0" fill="#dfe5e5" stroke="none" stroke-width="1"/>
+<rect x="1018.0" y="560" width="100" height="44" rx="0" fill="none" stroke="#dfe5e5" stroke-width="1.2"/>
+<rect x="1130.0" y="560" width="100" height="44" rx="0" fill="none" stroke="#dfe5e5" stroke-width="1.2"/>
+<rect x="1242.0" y="560" width="100" height="44" rx="0" fill="none" stroke="#dfe5e5" stroke-width="1.2"/>
+<rect x="1018.0" y="620" width="328.0" height="180" rx="0" fill="none" stroke="#dfe5e5" stroke-width="1.2"/>
+<text x="60" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#4b2fb0" text-anchor="start">The test: can you say the user task out loud in one sentence?</text>
+<rect x="560" y="893" width="20" height="20" rx="3" fill="#ffffff" stroke="#4b2fb0" stroke-width="1.8"/>
+<text x="590" y="909" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1e3a3f" text-anchor="start">Yes</text>
+<rect x="640" y="893" width="20" height="20" rx="3" fill="#ffffff" stroke="#4b2fb0" stroke-width="1.8"/>
+<text x="670" y="909" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1e3a3f" text-anchor="start">Not yet</text>
+<rect x="1440" y="180" width="420" height="806" rx="6" fill="#eff8fa" stroke="none" stroke-width="1"/>
+<text x="1468" y="230" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#274246" text-anchor="start">How to fill it in</text>
+<circle cx="1485" cy="273" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="279" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="1514" y="280" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Start with the role</text>
+<text x="1514" y="308" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">One specific user, not “everyone</text>
+<text x="1514" y="332" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">who is interested”.</text>
+<circle cx="1485" cy="375" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="381" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="1514" y="382" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Write the task</text>
+<text x="1514" y="410" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Use a verb. “Give an overview” is</text>
+<text x="1514" y="434" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">not a task.</text>
+<circle cx="1485" cy="477" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="483" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1514" y="484" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Describe the situation</text>
+<text x="1514" y="512" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Is it used in a meeting, at the</text>
+<text x="1514" y="536" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">desk or on the phone?</text>
+<circle cx="1485" cy="579" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="585" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1514" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Sketch the default view</text>
+<text x="1514" y="614" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Most users never change it. Choose it</text>
+<text x="1514" y="638" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">now.</text>
+<text x="1468" y="958" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">Based on guide B, chapter 1</text>
+<rect x="60" y="1030" width="30" height="20" rx="3" fill="#fbfbff" stroke="#c3baff" stroke-width="1.5"/>
+<text x="100" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Fill in</text>
+<rect x="178.0234375" y="1030" width="30" height="20" rx="3" fill="#ffffff" stroke="#b9c5c6" stroke-width="1.5"/>
+<text x="218.0234375" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Faint example: earnings</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">Course: Data visualisation and dashboards · Part B · Worksheet 1 of 3</text>
+</svg>

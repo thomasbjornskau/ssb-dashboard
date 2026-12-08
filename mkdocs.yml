@@ -1,0 +1,86 @@
+site_name: Dashboards at Statistics Norway
+site_description: Guides on dashboards at Statistics Norway, parts A–E, with worksheets for the course “Data visualisation and dashboards”. English translation.
+site_author: Thomas Bjørnskau
+site_url: https://thomasbjornskau.github.io/ssb-dashboard/
+repo_name: ssb-dashboard
+repo_url: https://github.com/thomasbjornskau/ssb-dashboard
+copyright: Draft · Statistics Norway · Guidance on the use of dashboards
+
+# Pages are served as .html files, so relative links to the figures also work in raw HTML.
+use_directory_urls: false
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Open Sans
+    code: Roboto Mono
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - toc.integrate
+    - search.highlight
+    - content.tooltips
+
+extra_css:
+  - assets/ssb.css
+extra_javascript:
+  - assets/ark.js
+
+markdown_extensions:
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.magiclink
+  - toc:
+      permalink: true
+      toc_depth: 2
+
+plugins:
+  - search:
+      lang: en
+
+nav:
+  - Home: index.md
+  - The guides:
+      - A Why dashboards?: a-why.md
+      - B What makes a good dashboard?: b-good-dashboard.md
+      - B1 The nine purposes: b1-nine-purposes.md
+      - C How should we work?: c-how-to-work.md
+      - D How do we make a dashboard?: d-how-to-make.md
+      - E How do we build the prototype?: e-building-the-prototype.md
+      - All the figures: figures.md
+  - Course:
+      - course/index.md
+      - A1 The production process: course/a1.md
+      - A2 Type of dashboard: course/a2.md
+      - A3 Five questions: course/a3.md
+      - B1 The user: course/b1.md
+      - B2 Purpose and chart: course/b2.md
+      - B3 The basic template: course/b3.md
+      - C1 Roles: course/c1.md
+      - C2 The dashboard card: course/c2.md
+      - D1 The user story: course/d1.md
+      - D2 From table to view: course/d2.md
+      - D3 The user test: course/d3.md
+      - E1 The build plan: course/e1.md

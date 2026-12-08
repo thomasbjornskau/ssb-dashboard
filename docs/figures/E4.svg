@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="60" y="92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#274246" text-anchor="start">The communication dashboard: earnings in your occupation</text>
+<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">One selection, three key figures and two charts on one screen</text>
+<line x1="60" y1="160" x2="1860" y2="160" stroke="#cdd3d4" stroke-width="2"/>
+<rect x="1740.0" y="62" width="120.0" height="40" rx="20" fill="#eff8fa" stroke="#c4dddb" stroke-width="1.5"/>
+<text x="1800.0" y="89" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#274246" text-anchor="middle">Example</text>
+<rect x="60" y="186" width="1340" height="800" rx="10" fill="#f3f5f5" stroke="#274246" stroke-width="2.5"/>
+<rect x="60" y="186" width="1340" height="30" rx="10" fill="#274246" stroke="none" stroke-width="1"/>
+<rect x="60" y="206" width="1340" height="10" rx="0" fill="#274246" stroke="none" stroke-width="1"/>
+<circle cx="78" cy="201" r="4.5" fill="#ffffff" stroke="none" stroke-width="1"/>
+<circle cx="94" cy="201" r="4.5" fill="#ffffff" stroke="none" stroke-width="1"/>
+<circle cx="110" cy="201" r="4.5" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="140" y="193" width="420" height="16" rx="8" fill="#3d585c" stroke="none" stroke-width="1"/>
+<text x="152" y="206" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#c4dddb" text-anchor="start">…/ssb-formidlingsprototyper/lonnyrke/#yrke=2223</text>
+<text x="84" y="240" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">Prototype. Made to try out dissemination of the statistics.</text>
+<text x="84" y="274" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#1e3a3f" text-anchor="start">What do people in your occupation earn?</text>
+<text x="84" y="304" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1e3a3f" text-anchor="start">Nurses had a median monthly salary of NOK 57,830 in November 2025. Women earned 96.0 per</text>
+<text x="84" y="326" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1e3a3f" text-anchor="start">cent of what men earned, compared with 93.4 per cent in all occupations.</text>
+<text x="996" y="256" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e3a3f" text-anchor="start">Choose an occupation</text>
+<rect x="996" y="266" width="380" height="40" rx="20" fill="#f1f1fe" stroke="#4b2fb0" stroke-width="2"/>
+<text x="1014" y="292" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3a3f" text-anchor="start">Nurses</text>
+<text x="996" y="326" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" fill="#4b2fb0" text-anchor="start">Show all occupations combined · See the list of all occupations</text>
+<rect x="84.0" y="348" width="422.6666666666667" height="92" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<g transform="translate(98.00,368.00) scale(0.6500)"><path fill="#274246" d="M50.84 6.88C56.49 6.88 61.08 11.47 61.08 17.11C61.08 22.76 56.49 27.35 50.84 27.35C45.19 27.35 40.6 22.76 40.6 17.11C40.6 11.47 45.19 6.88 50.84 6.88M50.84 28.56C57.15 28.56 62.28 23.42 62.28 17.11C62.28 10.8 57.15 5.67 50.84 5.67C44.53 5.67 39.4 10.8 39.4 17.11C39.4 23.42 44.53 28.56 50.84 28.56"/><path fill="#274246" d="M24.34 67.26C23.73 67.26 23.14 67.25 22.55 67.23C22.35 67.23 22.16 67.21 21.96 67.2C21.58 67.19 21.2 67.17 20.84 67.14C20.6 67.13 20.38 67.11 20.15 67.09C19.83 67.06 19.51 67.04 19.2 67C18.96 66.98 18.73 66.95 18.5 66.92C18.21 66.89 17.92 66.85 17.64 66.81C17.41 66.78 17.18 66.75 16.95 66.71C16.68 66.67 16.43 66.63 16.17 66.58C15.94 66.54 15.72 66.5 15.5 66.46C15.26 66.41 15.03 66.36 14.8 66.31C14.58 66.26 14.36 66.21 14.14 66.16C13.92 66.11 13.72 66.05 13.51 66C13.3 65.94 13.1 65.88 12.9 65.82L12.9 60.95C16.24 61.83 20.34 62.28 24.34 62.28C25.34 62.28 26.35 62.25 27.35 62.2L27.35 63.49L29.87 66.97C28.16 67.16 26.31 67.26 24.34 67.26M11.69 65.45C11.69 65.45 11.69 65.45 11.69 65.45C10.17 64.92 8.97 64.31 8.14 63.67C8.13 63.66 8.12 63.66 8.11 63.65C7.92 63.5 7.75 63.34 7.6 63.19C7.56 63.15 7.54 63.12 7.51 63.08C7.4 62.95 7.28 62.82 7.2 62.7C7.16 62.63 7.13 62.56 7.1 62.49C7.05 62.39 6.99 62.3 6.96 62.2C6.9 62.03 6.87 61.87 6.87 61.71L6.87 58.1C7.93 59.12 9.61 59.96 11.69 60.61L11.69 65.45M6.95 55.19C7.01 54.99 7.13 54.81 7.16 54.77C10.18 57.34 17.36 58.83 24.34 58.83C25.34 58.83 26.35 58.8 27.35 58.74L27.35 60.99C26.38 61.05 25.38 61.08 24.34 61.08C14.05 61.08 6.87 58.22 6.87 55.66C6.87 55.66 6.89 55.41 6.95 55.19M6.87 48.47C7.93 49.48 9.61 50.32 11.69 50.97L11.69 55.81C11.69 55.81 11.69 55.81 11.69 55.81C10.17 55.28 8.97 54.68 8.14 54.04C8.13 54.03 8.12 54.02 8.11 54.01C7.92 53.86 7.75 53.71 7.6 53.55C7.56 53.52 7.54 53.48 7.51 53.45C7.4 53.32 7.28 53.19 7.2 53.06C7.16 52.99 7.13 52.92 7.1 52.85C7.05 52.75 6.99 52.66 6.96 52.56C6.9 52.4 6.87 52.23 6.87 52.07L6.87 48.47M27.35 52.54L27.35 57.54C26.38 57.6 25.38 57.63 24.34 57.63C23.73 57.63 23.14 57.62 22.55 57.6C22.35 57.59 22.16 57.58 21.96 57.57C21.58 57.55 21.2 57.53 20.84 57.51C20.6 57.49 20.38 57.47 20.15 57.45C19.83 57.43 19.51 57.4 19.2 57.37C18.96 57.34 18.73 57.32 18.5 57.29C18.21 57.25 17.92 57.22 17.64 57.18C17.41 57.14 17.18 57.11 16.95 57.08C16.68 57.03 16.43 56.99 16.17 56.94C15.94 56.9 15.72 56.86 15.5 56.82C15.26 56.77 15.03 56.72 14.8 56.67C14.58 56.62 14.36 56.58 14.14 56.52C13.92 56.47 13.72 56.41 13.51 56.36C13.3 56.3 13.1 56.25 12.9 56.19L12.9 51.32C16.24 52.19 20.34 52.65 24.34 52.65C25.34 52.65 26.35 52.6 27.35 52.54M6.91 45.69C6.97 45.53 7.02 45.42 7.02 45.42C8.02 43.03 14.85 40.6 24.34 40.6C25.38 40.6 26.38 40.64 27.35 40.7L27.35 51.35C26.38 51.41 25.38 51.44 24.34 51.44C14.05 51.44 6.87 48.59 6.87 46.02C6.87 46.02 6.87 45.81 6.91 45.69M62.28 29.76L51.44 41.81L51.44 55.06L67.1 55.06L67.1 57.47L49.03 57.47L49.03 39.4L45.42 35.78L45.42 57.47L34.58 57.47L34.58 55.06L43.01 55.06L43.01 33.37L39.4 29.76C38.9 29.84 27.35 32.08 27.35 38.19L27.35 39.49C26.35 39.44 25.34 39.4 24.34 39.4C15.72 39.4 6.53 41.51 5.67 45.42L5.67 52.07C5.67 52.71 5.91 53.31 6.31 53.87C6.04 54.24 5.76 54.64 5.67 55.06L5.67 61.71C5.67 65.94 15.16 68.47 24.34 68.47C26.47 68.47 28.62 68.33 30.66 68.06L35.19 74.33L43.01 74.33L43.01 63.49L34.58 63.49L34.58 61.08L45.42 61.08L45.42 74.33L49.03 74.33L49.03 61.08L67.1 61.08L67.1 63.49L51.44 63.49L51.44 74.33L66.34 74.33L74.33 63.49L74.33 38.19C74.33 32.08 62.78 29.84 62.28 29.76"/><path fill="#ffffff" d="M50.84 27.35C56.49 27.35 61.08 22.76 61.08 17.11C61.08 11.47 56.49 6.88 50.84 6.88C45.19 6.88 40.6 11.47 40.6 17.11C40.6 22.76 45.19 27.35 50.84 27.35"/><path fill="#ffffff" d="M34.58 63.49L43.01 63.49L43.01 74.33L45.42 74.33L45.42 61.08L34.58 61.08L34.58 63.49"/><path fill="#ffffff" d="M43.01 55.06L34.58 55.06L34.58 57.47L45.42 57.47L45.42 35.78L43.01 33.37L43.01 55.06"/><path fill="#ffffff" d="M51.44 55.06L51.44 41.81L49.03 39.4L49.03 57.47L67.1 57.47L67.1 55.06L51.44 55.06"/><path fill="#ffffff" d="M49.03 74.33L51.44 74.33L51.44 63.49L67.1 63.49L67.1 61.08L49.03 61.08L49.03 74.33"/><path fill="#ffffff" d="M12.9 51.32L12.9 56.19C13.1 56.25 13.3 56.3 13.51 56.36C13.72 56.42 13.92 56.47 14.14 56.52C14.36 56.58 14.58 56.62 14.8 56.67C15.03 56.72 15.26 56.77 15.5 56.82C15.72 56.86 15.94 56.9 16.17 56.94C16.43 56.99 16.68 57.03 16.95 57.08C17.18 57.11 17.41 57.15 17.64 57.18C17.92 57.22 18.21 57.25 18.5 57.29C18.73 57.32 18.96 57.34 19.2 57.37C19.51 57.4 19.83 57.43 20.16 57.45C20.38 57.47 20.61 57.49 20.84 57.51C21.2 57.53 21.58 57.55 21.96 57.57C22.16 57.58 22.35 57.59 22.55 57.6C23.14 57.62 23.73 57.63 24.34 57.63C25.38 57.63 26.38 57.6 27.35 57.54L27.35 52.54C26.35 52.6 25.34 52.65 24.34 52.65C20.34 52.65 16.24 52.19 12.9 51.32"/><path fill="#ffffff" d="M24.34 51.44C25.38 51.44 26.38 51.41 27.35 51.35L27.35 40.7C26.38 40.64 25.38 40.6 24.34 40.6C14.85 40.6 8.02 43.03 7.02 45.42C7.02 45.42 6.97 45.53 6.91 45.69C6.87 45.81 6.87 46.02 6.87 46.02C6.87 48.59 14.05 51.44 24.34 51.44"/><path fill="#ffffff" d="M7.1 52.85C7.13 52.92 7.16 52.99 7.2 53.06C7.28 53.19 7.4 53.32 7.51 53.45C7.54 53.48 7.56 53.52 7.6 53.55C7.75 53.71 7.92 53.86 8.11 54.01C8.12 54.02 8.13 54.03 8.14 54.04C8.97 54.68 10.17 55.28 11.69 55.81C11.69 55.81 11.69 55.81 11.69 55.81L11.69 50.97C9.61 50.32 7.93 49.48 6.87 48.47L6.87 52.07C6.87 52.23 6.9 52.4 6.96 52.56C6.99 52.66 7.05 52.75 7.1 52.85"/><path fill="#ffffff" d="M24.34 61.08C25.38 61.08 26.38 61.05 27.35 60.99L27.35 58.74C26.35 58.8 25.34 58.83 24.34 58.83C17.36 58.83 10.18 57.34 7.16 54.77C7.13 54.81 7.01 54.99 6.95 55.19C6.89 55.41 6.87 55.66 6.87 55.66C6.87 58.22 14.05 61.08 24.34 61.08"/><path fill="#ffffff" d="M6.87 61.71C6.87 61.87 6.9 62.03 6.96 62.2C6.99 62.3 7.05 62.39 7.1 62.49C7.13 62.56 7.16 62.63 7.2 62.7C7.28 62.83 7.4 62.95 7.51 63.08C7.54 63.12 7.56 63.15 7.6 63.19C7.75 63.34 7.92 63.5 8.11 63.65C8.12 63.66 8.13 63.66 8.14 63.67C8.97 64.31 10.17 64.92 11.69 65.45C11.69 65.45 11.69 65.45 11.69 65.45L11.69 60.61C9.61 59.96 7.93 59.12 6.87 58.1L6.87 61.71"/><path fill="#ffffff" d="M27.35 62.2C26.35 62.25 25.34 62.28 24.34 62.28C20.34 62.28 16.24 61.83 12.9 60.95L12.9 65.82C13.1 65.88 13.3 65.94 13.51 66C13.72 66.05 13.92 66.11 14.14 66.16C14.36 66.21 14.58 66.26 14.8 66.31C15.03 66.36 15.26 66.41 15.5 66.46C15.72 66.5 15.94 66.54 16.17 66.58C16.43 66.63 16.68 66.67 16.95 66.71C17.18 66.75 17.41 66.78 17.64 66.81C17.92 66.85 18.21 66.89 18.5 66.92C18.73 66.95 18.96 66.98 19.2 67C19.51 67.04 19.83 67.06 20.15 67.09C20.38 67.11 20.6 67.13 20.84 67.14C21.2 67.17 21.58 67.19 21.96 67.21C22.16 67.21 22.35 67.23 22.55 67.23C23.14 67.25 23.73 67.26 24.34 67.26C26.31 67.26 28.16 67.16 29.87 66.97L27.35 63.49L27.35 62.2"/></g>
+<text x="166.0" y="374" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5e787a" text-anchor="start">Median monthly earnings 2025</text>
+<text x="166.0" y="408" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#1e3a3f" text-anchor="start">NOK 57,830</text>
+<text x="166.0" y="428" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">NOK 2,030 more than all occupations</text>
+<rect x="518.6666666666667" y="348" width="422.6666666666667" height="92" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<g transform="translate(532.67,368.00) scale(0.6500)"><path fill="#ffffff" d="M67.04 20.22L54.37 20.22C50.83 20.22 47.96 23.09 47.96 26.63L47.96 43.96L47.96 43.96C47.98 45.51 49.23 46.76 50.79 46.76C52.34 46.76 53.6 45.51 53.61 43.96L53.61 43.96L53.61 69.93C53.61 71.86 55.11 73.49 57.03 73.56C59.05 73.63 60.7 72.02 60.7 70.02C60.7 72.02 62.36 73.64 64.38 73.56C66.3 73.49 67.79 71.86 67.79 69.93L67.79 43.96L67.8 43.96C67.81 45.51 69.07 46.77 70.62 46.77C72.18 46.77 73.44 45.51 73.45 43.96L73.45 43.96L73.45 26.63C73.45 23.09 70.58 20.22 67.04 20.22"/><path fill="#274246" d="M54.21 44.03L54.21 69.93C54.21 71.55 55.49 72.91 57.05 72.96C57.86 72.99 58.62 72.7 59.2 72.14C59.78 71.58 60.1 70.83 60.1 70.02L61.31 70.02C61.31 70.83 61.63 71.58 62.21 72.14C62.79 72.7 63.55 72.99 64.36 72.96C65.92 72.91 67.19 71.55 67.19 69.93L67.19 43.96L68.4 43.96L68.4 43.96L68.4 44.01C68.44 45.2 69.43 46.17 70.62 46.17C71.84 46.17 72.84 45.18 72.85 43.96L72.85 26.63C72.85 23.43 70.24 20.82 67.04 20.82L54.37 20.82C51.17 20.82 48.56 23.43 48.56 26.63L48.56 43.96C48.57 45.17 49.57 46.16 50.79 46.16C52 46.16 53 45.17 53.01 43.96L54.21 43.97C54.21 43.99 54.21 44.01 54.21 44.03M57.16 74.17C57.11 74.17 57.06 74.17 57.01 74.17C54.8 74.09 53.01 72.19 53.01 69.93L53.01 46.54C52.41 47.06 51.63 47.37 50.79 47.37C48.91 47.37 47.38 45.84 47.36 43.97L47.36 26.63C47.36 22.76 50.51 19.62 54.37 19.62L67.04 19.62C70.9 19.62 74.05 22.76 74.05 26.63L74.05 43.96C74.03 45.84 72.5 47.37 70.62 47.37C69.78 47.37 69 47.06 68.4 46.54L68.4 69.93C68.4 72.19 66.6 74.09 64.4 74.17C63.27 74.2 62.19 73.79 61.37 73C61.11 72.75 60.89 72.48 60.7 72.18C60.52 72.48 60.3 72.75 60.04 73C59.26 73.76 58.24 74.17 57.16 74.17"/><path fill="#ffffff" d="M66.31 12.1C66.31 15.24 63.76 17.79 60.62 17.79C57.47 17.79 54.92 15.24 54.92 12.1C54.92 8.95 57.47 6.4 60.62 6.4C63.76 6.4 66.31 8.95 66.31 12.1"/><path fill="#274246" d="M60.62 7.01C57.81 7.01 55.53 9.29 55.53 12.09C55.53 14.9 57.81 17.19 60.62 17.19C63.42 17.19 65.71 14.9 65.71 12.09C65.71 9.29 63.42 7.01 60.62 7.01M60.62 18.39C57.15 18.39 54.32 15.57 54.32 12.09C54.32 8.62 57.15 5.8 60.62 5.8C64.09 5.8 66.91 8.62 66.91 12.09C66.91 15.57 64.09 18.39 60.62 18.39"/><path fill="#274246" d="M60.7 70.94C60.37 70.94 60.1 70.67 60.1 70.33L60.1 52.9C60.1 52.57 60.37 52.3 60.7 52.3C61.04 52.3 61.31 52.57 61.31 52.9L61.31 70.33C61.31 70.67 61.04 70.94 60.7 70.94"/><path fill="#274246" d="M67.8 46.08C67.46 46.08 67.19 45.81 67.19 45.48L67.19 34.32C67.19 33.98 67.46 33.71 67.8 33.71C68.13 33.71 68.4 33.98 68.4 34.32L68.4 45.48C68.4 45.81 68.13 46.08 67.8 46.08"/><path fill="#274246" d="M53.61 46.08C53.28 46.08 53.01 45.81 53.01 45.48L53.01 34.32C53.01 33.98 53.28 33.71 53.61 33.71C53.94 33.71 54.21 33.98 54.21 34.32L54.21 45.48C54.21 45.81 53.94 46.08 53.61 46.08"/><path fill="#274246" d="M67.04 20.22L54.37 20.22C50.83 20.22 47.96 23.09 47.96 26.63L47.96 43.96L47.96 43.96L53.61 43.96L53.61 43.96L53.61 69.93L67.79 69.93L67.79 43.96L67.8 43.96L73.45 43.96L73.45 43.96L73.45 26.63C73.45 23.09 70.58 20.22 67.04 20.22"/><path fill="#274246" d="M60.7 70.94C60.37 70.94 60.1 70.67 60.1 70.33L60.1 52.9C60.1 52.57 60.37 52.3 60.7 52.3C61.04 52.3 61.31 52.57 61.31 52.9L61.31 70.33C61.31 70.67 61.04 70.94 60.7 70.94"/><path fill="#274246" d="M67.8 46.08C67.46 46.08 67.19 45.81 67.19 45.48L67.19 34.32C67.19 33.98 67.46 33.71 67.8 33.71C68.13 33.71 68.4 33.98 68.4 34.32L68.4 45.48C68.4 45.81 68.13 46.08 67.8 46.08"/><path fill="#274246" d="M53.61 46.08C53.28 46.08 53.01 45.81 53.01 45.48L53.01 34.32C53.01 33.98 53.28 33.71 53.61 33.71C53.94 33.71 54.21 33.98 54.21 34.32L54.21 45.48C54.21 45.81 53.94 46.08 53.61 46.08"/><path fill="#ffffff" d="M37.86 42.88C37.55 41.75 33.75 29.06 31.99 23.18C31.46 21.42 29.85 20.22 28.01 20.22L16.45 20.22C14.6 20.22 12.97 21.45 12.46 23.23C10.75 29.24 7.06 42.2 6.82 42.96C6.36 44.45 6.95 45.99 8.43 46.39C10.27 46.89 11.39 45.31 11.86 43.96C11.13 46.35 9.73 51.51 9.73 51.51L15.38 51.51L15.38 69.93C15.38 71.86 16.88 73.5 18.8 73.56C20.81 73.64 22.47 72.02 22.47 70.02C22.47 72.02 24.13 73.64 26.15 73.56C28.07 73.49 29.56 71.86 29.56 69.93L29.57 51.51L34.92 51.51L32.87 43.96C33.34 45.31 34.34 46.89 36.3 46.39C37.45 46.1 38.44 44.97 37.86 42.88"/><path fill="#274246" d="M21.87 70.02L23.07 70.02C23.07 70.83 23.39 71.58 23.97 72.14C24.55 72.7 25.31 72.99 26.13 72.96C27.69 72.91 28.96 71.55 28.96 69.93L28.96 50.91L34.13 50.91L32.28 44.12L33.43 43.76C34.02 45.43 34.93 46.12 36.15 45.81C36.6 45.69 36.96 45.42 37.18 45.05C37.47 44.55 37.51 43.85 37.28 43.04C37.06 42.25 34.98 35.26 31.41 23.35C30.96 21.84 29.59 20.82 28.01 20.82L16.45 20.82C14.88 20.82 13.47 21.88 13.04 23.4C11.03 30.45 7.63 42.4 7.4 43.14C7.19 43.8 7.24 44.47 7.52 44.98C7.75 45.4 8.12 45.68 8.59 45.81C10.27 46.27 11.08 44.36 11.29 43.76L12.44 44.14C11.88 45.94 10.93 49.38 10.52 50.91L15.98 50.91L15.98 69.93C15.98 71.55 17.25 72.91 18.82 72.96C19.63 72.99 20.39 72.7 20.97 72.14C21.55 71.58 21.87 70.83 21.87 70.02M26.02 74.17C24.94 74.17 23.92 73.76 23.14 73C22.88 72.75 22.66 72.48 22.47 72.18C22.29 72.48 22.07 72.75 21.81 73C20.99 73.79 19.92 74.2 18.78 74.16C16.57 74.09 14.78 72.19 14.78 69.93L14.78 52.11L8.94 52.11L9.15 51.35C9.16 51.32 9.79 49.01 10.42 46.77C9.81 47.09 9.1 47.2 8.27 46.97C7.48 46.76 6.85 46.27 6.46 45.57C6.03 44.77 5.95 43.75 6.25 42.78C6.47 42.05 9.87 30.12 11.88 23.07C12.46 21.04 14.34 19.62 16.45 19.62L28.01 19.62C30.13 19.62 31.96 20.98 32.56 23C35.09 31.43 38.16 41.7 38.44 42.72C38.84 44.15 38.54 45.11 38.22 45.65C37.84 46.31 37.21 46.78 36.44 46.97C35.64 47.18 34.9 47.1 34.25 46.76L35.71 52.11L30.17 52.11L30.17 69.93C30.17 72.19 28.37 74.09 26.17 74.16C26.12 74.17 26.07 74.17 26.02 74.17"/><path fill="#274246" d="M37.86 42.88C37.86 42.88 33.75 29.06 31.99 23.18C31.46 21.42 29.85 20.22 28.01 20.22L16.45 20.22C14.6 20.22 12.97 21.45 12.46 23.23C10.75 29.24 6.82 42.96 6.82 42.96L11.86 43.96L9.73 51.51L15.38 51.51L15.38 69.93L29.56 69.93L29.57 51.51L34.92 51.51L32.87 43.96L37.86 42.88"/><path fill="#ffffff" d="M28.04 12.1C28.04 15.24 25.49 17.79 22.35 17.79C19.21 17.79 16.66 15.24 16.66 12.1C16.66 8.95 19.21 6.4 22.35 6.4C25.49 6.4 28.04 8.95 28.04 12.1"/><path fill="#274246" d="M22.35 7.01C19.54 7.01 17.26 9.29 17.26 12.09C17.26 14.9 19.54 17.19 22.35 17.19C25.16 17.19 27.44 14.9 27.44 12.09C27.44 9.29 25.16 7.01 22.35 7.01M22.35 18.39C18.88 18.39 16.06 15.57 16.06 12.09C16.06 8.62 18.88 5.8 22.35 5.8C25.82 5.8 28.64 8.62 28.64 12.09C28.64 15.57 25.82 18.39 22.35 18.39"/><path fill="#274246" d="M11.68 45.22C11.63 45.22 11.57 45.21 11.52 45.19C11.2 45.1 11.01 44.77 11.1 44.45L14.27 33.34C14.36 33.02 14.69 32.83 15.01 32.93C15.33 33.02 15.51 33.35 15.42 33.67L12.26 44.78C12.19 45.04 11.95 45.22 11.68 45.22"/><path fill="#274246" d="M33.06 45.22C32.79 45.22 32.55 45.04 32.48 44.78L29.32 33.67C29.23 33.35 29.41 33.02 29.73 32.93C30.05 32.83 30.38 33.02 30.47 33.34L33.64 44.45C33.73 44.77 33.54 45.1 33.22 45.19C33.17 45.21 33.11 45.22 33.06 45.22"/><path fill="#274246" d="M22.47 70.94C22.14 70.94 21.87 70.67 21.87 70.33L21.87 52.9C21.87 52.57 22.14 52.3 22.47 52.3C22.81 52.3 23.07 52.57 23.07 52.9L23.07 70.33C23.07 70.67 22.81 70.94 22.47 70.94"/></g>
+<text x="600.6666666666667" y="374" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5e787a" text-anchor="start">Women's earnings as a percentage of men's</text>
+<text x="600.6666666666667" y="408" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#1e3a3f" text-anchor="start">96.0%</text>
+<text x="600.6666666666667" y="428" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">Women NOK 57,550, men NOK 59,950</text>
+<rect x="953.3333333333334" y="348" width="422.6666666666667" height="92" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<g transform="translate(967.33,368.00) scale(0.6500)"><path fill="#ffffff" d="M24.94 6.88C20.29 6.88 16.51 10.66 16.51 15.31C16.51 19.96 20.29 23.74 24.94 23.74C29.59 23.74 33.38 19.96 33.38 15.31C33.38 10.66 29.59 6.88 24.94 6.88"/><path fill="#ffffff" d="M55.06 20.13C50.41 20.13 46.62 23.91 46.62 28.56C46.62 33.21 50.41 36.99 55.06 36.99C59.71 36.99 63.49 33.21 63.49 28.56C63.49 23.91 59.71 20.13 55.06 20.13"/><path fill="#ffffff" d="M34.19 27.38L24.94 36.24L15.69 27.38C13 27.67 6.87 28.99 6.87 32.16L6.87 52.93L12.9 59.25L12.9 55.06L12.9 53.85L12.9 40C12.9 39.67 13.17 39.4 13.5 39.4C13.83 39.4 14.1 39.67 14.1 40L14.1 53.85L35.78 53.85L35.78 45.51C35.78 42.42 39.79 40.84 42.93 40.07L43.01 40.05L43.01 32.16C43.01 28.99 36.89 27.67 34.19 27.38"/><path fill="#ffffff" d="M14.1 55.06H35.78V59.88H14.1Z"/><path fill="#274246" d="M24.94 6.88C29.59 6.88 33.38 10.66 33.38 15.31C33.38 19.96 29.59 23.74 24.94 23.74C20.29 23.74 16.51 19.96 16.51 15.31C16.51 10.66 20.29 6.88 24.94 6.88M24.94 24.94C30.26 24.94 34.58 20.62 34.58 15.31C34.58 9.99 30.26 5.67 24.94 5.67C19.63 5.67 15.31 9.99 15.31 15.31C15.31 20.62 19.63 24.94 24.94 24.94"/><path fill="#274246" d="M55.06 20.13C59.71 20.13 63.49 23.91 63.49 28.56C63.49 33.21 59.71 36.99 55.06 36.99C50.41 36.99 46.62 33.21 46.62 28.56C46.62 23.91 50.41 20.13 55.06 20.13M55.06 38.19C60.37 38.19 64.69 33.87 64.69 28.56C64.69 23.24 60.37 18.92 55.06 18.92C49.74 18.92 45.42 23.24 45.42 28.56C45.42 33.87 49.74 38.19 55.06 38.19"/><path fill="#274246" d="M44.22 69.51H65.9V74.33H44.22Z"/><path fill="#274246" d="M43.01 38.51L43.01 40.05C42.98 40.05 42.96 40.06 42.93 40.07C39.79 40.84 35.78 42.42 35.78 45.51L35.78 53.85L14.1 53.85L14.1 40C14.1 39.67 13.83 39.4 13.5 39.4C13.17 39.4 12.9 39.67 12.9 40L12.9 53.85L12.9 55.06L12.9 59.25L6.88 52.93L6.88 32.16C6.88 28.99 13 27.67 15.69 27.38L24.94 36.24L34.19 27.38C36.89 27.67 43.01 28.99 43.01 32.16L43.01 38.51M14.1 55.06H35.78V59.87H14.1ZM63.49 39.4L55.06 48.09L46.63 39.4C46.51 39.42 45.53 39.52 44.22 39.78L44.22 32.16C44.22 27.11 34.45 26.19 34.03 26.15L33.76 26.13L24.94 34.57L16.13 26.13L15.86 26.15C15.44 26.19 5.67 27.11 5.67 32.16L5.67 53.41L12.98 61.08L35.78 61.08L35.78 66.32L43.01 74.33L43.01 54.45C43.01 54.12 43.28 53.85 43.61 53.85C43.95 53.85 44.22 54.12 44.22 54.45L44.22 68.31L65.9 68.31L65.9 54.45C65.9 54.12 66.17 53.85 66.5 53.85C66.83 53.85 67.1 54.12 67.1 54.45L67.1 74.33L74.33 66.32L74.33 45.51C74.33 40.52 63.89 39.46 63.49 39.4"/></g>
+<text x="1035.3333333333335" y="374" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#5e787a" text-anchor="start">Jobs in the occupation, November 2025</text>
+<text x="1035.3333333333335" y="408" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#1e3a3f" text-anchor="start">69,015</text>
+<text x="1035.3333333333335" y="428" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">88.6 per cent of the jobs are held by women</text>
+<rect x="84.0" y="454" width="640.0" height="476" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="100.0" y="480" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a3f" text-anchor="start">Change for women and men</text>
+<rect x="736.0" y="454" width="640.0" height="476" rx="6" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="752.0" y="480" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a3f" text-anchor="start">The occupation among all occupations</text>
+<line x1="144" y1="857.8333333333334" x2="644.0" y2="857.8333333333334" stroke="#cdd3d4" stroke-width="1"/>
+<text x="136" y="861.8333333333334" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="end">40,000</text>
+<line x1="144" y1="697.0" x2="644.0" y2="697.0" stroke="#cdd3d4" stroke-width="1"/>
+<text x="136" y="701.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="end">50,000</text>
+<line x1="144" y1="536.1666666666667" x2="644.0" y2="536.1666666666667" stroke="#cdd3d4" stroke-width="1"/>
+<text x="136" y="540.1666666666667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="end">60,000</text>
+<polyline points="144.0,866.0 199.6,850.6 255.1,832.7 310.7,806.8 366.2,791.1 421.8,764.1 477.3,734.3 532.9,686.4 588.4,640.9 644.0,603.7" fill="none" stroke="#b9c5c6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.0" y="607.7166666666667" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#b9c5c6" text-anchor="start">All</text>
+<polyline points="144.0,802.5 199.6,782.9 255.1,758.4 310.7,730.3 366.2,726.8 421.8,689.3 477.3,663.4 532.9,614.0 588.4,566.4 644.0,537.0" fill="none" stroke="#1d9de2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.0" y="540.9708333333333" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#1d9de2" text-anchor="start">Men</text>
+<polyline points="144.0,830.0 199.6,810.1 255.1,789.5 310.7,755.4 366.2,750.6 421.8,715.2 477.3,692.7 532.9,648.1 588.4,601.6 644.0,575.6" fill="none" stroke="#c78800" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.0" y="587.5708333333333" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#c78800" text-anchor="start">Women</text>
+<text x="144.0" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">2016</text>
+<text x="310.66666666666663" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">2019</text>
+<text x="477.3333333333333" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">2022</text>
+<text x="644.0" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">2025</text>
+<line x1="421.77777777777777" y1="504" x2="421.77777777777777" y2="890" stroke="#274246" stroke-width="1"/>
+<rect x="326.77777777777777" y="510" width="236" height="78" rx="4" fill="#274246" stroke="none" stroke-width="1"/>
+<text x="336.77777777777777" y="528" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="start">2021</text>
+<text x="336.77777777777777" y="545" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#ffffff" text-anchor="start">Women: NOK 48,870  Men: NOK 50,480</text>
+<text x="336.77777777777777" y="562" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#ffffff" text-anchor="start">All occupations: NOK 45,830</text>
+<text x="336.77777777777777" y="579" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#ffffff" text-anchor="start">Women as % of men: 96.8%</text>
+<text x="841.8333333333334" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">70%</text>
+<text x="933.5" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">80%</text>
+<text x="1025.1666666666667" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">90%</text>
+<text x="1116.8333333333335" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">100%</text>
+<text x="1208.5" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">110%</text>
+<text x="1300.1666666666665" y="908" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="middle">120%</text>
+<line x1="1116.8333333333335" y1="504" x2="1116.8333333333335" y2="890" stroke="#274246" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="1120.8333333333335" y="514" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">Equal pay</text>
+<circle cx="962.1054870892019" cy="654.2962105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="946.4647416656662" cy="683.754105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1023.8009056383289" cy="785.658105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1086.4875258340714" cy="651.573894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1111.5413319946451" cy="526.2661052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1076.0212011076496" cy="706.1421052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="984.9245501920956" cy="670.5894736842106" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="947.1074074074074" cy="598.7934736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1097.734160623702" cy="619.1092631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1085.5976747743612" cy="664.2509473684211" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="991.457957957958" cy="690.2145263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1015.014657980456" cy="649.5829473684211" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1088.1569498755775" cy="674.1244210526315" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1034.0086385164432" cy="621.790947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1096.673609088261" cy="735.8437894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1125.6379117140914" cy="673.3117894736843" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1116.149877115953" cy="521.5934736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1142.4497716894978" cy="714.7153684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1154.833502882333" cy="690.0113684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1118.6951524999154" cy="611.633052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1094.8301900271467" cy="733.1621052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1007.4012718801159" cy="722.0696842105264" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1056.6475590617974" cy="709.0675789473685" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1089.8172043010752" cy="739.3787368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1081.3127960044776" cy="704.6793684210527" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1030.0416039878478" cy="572.3016842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1039.554090754781" cy="665.2261052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1176.2386297091548" cy="798.1320000000001" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1065.9269792467333" cy="805.6082105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="931.8610046828438" cy="786.8364210526315" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1080.7668135557656" cy="757.9473684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="962.1018755328219" cy="788.421052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="980.4454366301268" cy="703.948" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1094.8528715216103" cy="740.9227368421052" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1042.2363966142684" cy="693.3837894736841" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1011.5177696078432" cy="629.9985263157895" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1050.0413715001687" cy="742.101052631579" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1053.6988451150228" cy="732.9995789473684" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1044.5745442198192" cy="760.6696842105263" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1099.1629806734409" cy="741.9791578947369" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1078.843669999517" cy="732.7964210526316" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1049.4994817981603" cy="703.1353684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1064.0356849202433" cy="692.1648421052631" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1053.5969807175056" cy="657.5873684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="994.9963973237262" cy="717.5595789473684" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1064.8946903833983" cy="611.6736842105263" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1015.9055909759686" cy="695.9029473684211" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1082.2056155169716" cy="668.2328421052632" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="991.7352941176471" cy="673.3117894736843" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="969.9726164702108" cy="682.3726315789473" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1051.4156559853611" cy="707.1172631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1066.0760586391134" cy="717.3157894736842" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="997.8014705882354" cy="757.2566315789473" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1095.7132058155823" cy="735.0311578947369" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1097.2048035844534" cy="752.6246315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1053.9803378200054" cy="765.9924210526316" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1010.9256870443073" cy="674.3275789473685" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1006.2447934645036" cy="576.4867368421053" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1054.9475235849056" cy="752.6246315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1080.4218582017766" cy="779.5227368421052" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="987.2777777777777" cy="742.6292631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1065.6182795698924" cy="707.1578947368421" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1116.1045476228335" cy="756.5658947368421" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1089.8580357676894" cy="791.062105263158" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1014.9193482791927" cy="770.6244210526315" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1135.365718207912" cy="790.8183157894737" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1118.9222053424483" cy="797.4412631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1012.202380952381" cy="744.1326315789473" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1066.7484436898699" cy="756.9722105263158" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1133.047376570782" cy="783.1389473684211" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1122.3285806869735" cy="760.2633684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1113.7217696311382" cy="773.1842105263158" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1141.584386569641" cy="794.3126315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1067.1967656958875" cy="743.8075789473685" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1090.4986811170365" cy="781.8793684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1128.0657964837505" cy="781.5949473684211" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1055.1106965174129" cy="779.4008421052631" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1019.8095238095239" cy="718.1284210526316" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1019.2043235704324" cy="708.4581052631579" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="989.9293632220716" cy="705.6951578947369" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="985.9154907908039" cy="726.2141052631579" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1040.4327409223226" cy="761.4823157894737" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1060.9743700297022" cy="741.7760000000001" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1051.2491125443728" cy="746.6517894736842" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1046.4410850303125" cy="764.8547368421052" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1054.979064709081" cy="750.5117894736842" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1064.2092105836712" cy="702.6071578947368" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1063.1777777777777" cy="712.0743157894738" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1025.5745920745921" cy="701.7538947368421" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1015.8100716071352" cy="697.325052631579" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1062.223404255319" cy="757.9473684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1055.0014577259476" cy="710.5303157894737" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1047.0102821616451" cy="706.5484210526316" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1029.8003663003665" cy="742.7511578947368" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1042.912333838129" cy="694.9277894736842" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1029.47071730941" cy="683.4696842105263" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1116.8333333333335" cy="530.5324210526317" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="982.3482384823848" cy="715.6092631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1093.1153846153848" cy="784.0328421052632" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1120.6233477416527" cy="795.0846315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1049.041661064049" cy="722.9229473684211" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1037.6230246233001" cy="734.1372631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1112.3023407760923" cy="774.6875789473685" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1011.8724505946727" cy="742.6292631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1092.9467762620964" cy="784.3578947368421" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1119.6801242236024" cy="749.8210526315789" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1049.7792908408194" cy="742.5073684210527" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1077.1772046589017" cy="749.2928421052632" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1115.3075334443006" cy="792.5248421052631" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1068.866166474285" cy="806.6646315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1102.2479909996784" cy="761.1572631578947" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1074.3799429996438" cy="789.7618947368421" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1061.901997503121" cy="757.9473684210526" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1094.3157653528872" cy="793.1343157894737" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1106.332856038911" cy="715.6905263157895" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="980.390286512928" cy="777.3286315789474" r="3" fill="#8fa1c4" stroke="none" stroke-width="1"/>
+<circle cx="1077.398036888691" cy="740.8008421052632" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1055.2361492046077" cy="717.7627368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1074.6048689138577" cy="724.1012631578948" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1114.872249388753" cy="746.0016842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1007.802496328928" cy="742.4667368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1009.1200084068936" cy="664.6166315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1088.4603174603174" cy="757.9473684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1081.7039091389329" cy="732.4307368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1044.9970914279443" cy="766.6831578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1073.084271349242" cy="741.4915789473685" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1282.2285367674506" cy="717.8846315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1069.0637068892825" cy="691.1896842105264" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1090.5483605519685" cy="801.4637894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1040.6060482777325" cy="773.428" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1050.235310269083" cy="767.1707368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="977.4297852938738" cy="686.8421052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="811.7835388562444" cy="530.6543157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="950.0187814256137" cy="516.5551578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1084.4749537737434" cy="775.9065263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1087.529145786533" cy="783.2608421052631" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1183.4604977286194" cy="795.4909473684211" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1080.9738921817668" cy="777.734947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1037.6944444444443" cy="784.6016842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1124.7199426428415" cy="826.1677894736843" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="990.1029808500288" cy="730.9273684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1060.62193255725" cy="771.112" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1094.7930708065126" cy="801.22" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="912.283272530739" cy="651.573894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1014.3799645651852" cy="755.3875789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1041.7173979513836" cy="762.0105263157894" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="989.7108307890085" cy="770.8275789473685" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1013.43520620507" cy="743.3199999999999" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1014.8447675863783" cy="748.2364210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1078.7701020662184" cy="745.5953684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="818.9370370370369" cy="585.2631578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1057.2333563894172" cy="783.0576842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1022.2831125827814" cy="784.6016842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1063.7973746422795" cy="802.8858947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="977.9228945780536" cy="718.9816842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="999.2555555555555" cy="734.2591578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="996.0538363375339" cy="783.5452631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1062.1811201445348" cy="793.7844210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1080.0290806754222" cy="802.0732631578948" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1118.4833333333333" cy="808.493052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1052.562103929024" cy="752.1776842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1060.581820382474" cy="798.4164210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1112.6721833427905" cy="797.8475789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1120.4316323192672" cy="804.2267368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="897.2214661193923" cy="841.1202105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1008.248511599261" cy="820.9263157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1126.844709897611" cy="832.425052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1010.5" cy="787.5271578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1008.8984753984754" cy="817.2694736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1035.6166666666668" cy="817.4726315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1110.3707482993198" cy="793.5" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1073.3295570524597" cy="749.0896842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1092.4747985599176" cy="777.0442105263157" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1084.7633624878522" cy="721.4195789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="961.2450416786432" cy="757.9473684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1142.7134309283142" cy="776.5566315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1031.4037800687286" cy="820.2355789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1078.4595722483045" cy="811.0528421052632" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1028.4112457482993" cy="771.0307368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1120.516282512159" cy="819.7073684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1064.452380952381" cy="861.4766315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1121.1857968620975" cy="814.3033684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1110.2469709777401" cy="820.4387368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1132.7360962375956" cy="820.398105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1137.3141720896601" cy="822.5515789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1090.506684822976" cy="850.8717894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1075.7376664056383" cy="807.3553684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="993.3006426650927" cy="818.8947368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1114.5838445807772" cy="879.6795789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1187.6744258224705" cy="830.7997894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1124.6709417257898" cy="787.2427368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1148.4996985591124" cy="780.6197894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1068.192344464932" cy="815.6035789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1089.0114405034997" cy="783.5452631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1005.6530618293913" cy="787.4865263157894" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1182.4308321753897" cy="826.3303157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1117.0367657937563" cy="828.8088421052631" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1146.9892323952965" cy="801.4231578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1125.1595258497573" cy="773.2654736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1116.6125561978165" cy="843.233052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1099.2947184853015" cy="742.3854736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1066.2834179357021" cy="840.3482105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1129.0024539383699" cy="842.8267368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1090.1132703081232" cy="860.1357894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1055.6751774869558" cy="859.6075789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1138.7823549605218" cy="850.7092631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1047.790225801358" cy="852.0907368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1061.8333333333333" cy="818.4884210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1066.7474226804125" cy="816.0911578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1073.8539659006672" cy="797.4006315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1059.4387563082714" cy="862.8987368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1078.0375543140906" cy="774.972" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1112.8916228698838" cy="842.0547368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="963.3617418508427" cy="757.9473684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1053.6969787715445" cy="818.1633684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1096.2002735443534" cy="841.1608421052631" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1153.4036470775602" cy="836.2444210526315" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1132.2247608926673" cy="819.1385263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1109.2404618473897" cy="850.7092631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1105.324963609898" cy="864.1583157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1118.2614808220194" cy="829.1745263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1126.6301109221924" cy="842.8267368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1160.5406841150557" cy="851.3593684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1123.1069612827532" cy="802.9265263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1089.1643625192012" cy="839.7387368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1094.3005220796172" cy="828.7682105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1030.9523339907955" cy="766.0330526315789" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1074.8964358749636" cy="784.7642105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1096.7052455016774" cy="835.3505263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1095.0282960199006" cy="839.8606315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="987.3526516820921" cy="833.6846315789473" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1038.4496501109404" cy="856.8446315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1044.454181494662" cy="835.0661052631579" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1085.3720748829953" cy="857.0884210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1014.9310098006828" cy="771.0713684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1041.9439459088926" cy="794.8408421052632" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1026.9640522875818" cy="817.2694736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="983.8648055400977" cy="793.5" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1076.6495949074074" cy="825.3957894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1041.2900779007791" cy="814.0595789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1044.759397199807" cy="817.6757894736842" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1105.58143601927" cy="806.7052631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="895.7442244224422" cy="807.396" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1034.9446937249304" cy="813.0031578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="980.0277777777778" cy="798.7414736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1040.1567558638917" cy="808.168" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1004.0157181014999" cy="814.8315789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1033.1473196291818" cy="744.4983157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1023.1046353101568" cy="794.3532631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1067.916956314319" cy="816.8631578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1069.4162700875922" cy="819.5042105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="998.139175257732" cy="822.0233684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1010.2325834542816" cy="788.7054736842106" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="917.5056849240189" cy="767.7802105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1009.3501654684469" cy="775.6627368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1143.4556554868527" cy="794.2313684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1059.2476219804284" cy="814.4658947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1010.2904989499601" cy="830.4747368421052" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1037.5618448637317" cy="839.2511578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1040.8308408474452" cy="827.8336842105264" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1257.4486343885785" cy="811.7842105263157" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1084.5080501531666" cy="822.8766315789474" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1087.3002239084462" cy="686.1107368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1079.6483302601926" cy="815.0753684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1038.6715438950555" cy="772.9404210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1060.5793380211662" cy="822.9172631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1043.904928254827" cy="833.8065263157895" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1064.4698451507743" cy="833.7658947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1168.3389440542503" cy="835.9193684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1117.7187877324318" cy="843.5987368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1065.004749083838" cy="835.2286315789473" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1043.1708698439838" cy="824.1362105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1090.6548244611986" cy="834.6191578947369" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1032.3928255093003" cy="830.9216842105263" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="989.2281426137108" cy="816.9444210526316" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1010.6557271557272" cy="809.4275789473684" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1031.9973039865642" cy="707.4016842105264" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1096.8197376839412" cy="842.9892631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1108.308003945607" cy="819.8292631578947" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1071.1644852578988" cy="819.8698947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1022.4888437479848" cy="802.6014736842105" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1001.6851378491874" cy="790.2088421052632" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="953.0382977531237" cy="772.4122105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1116.8333333333335" cy="844.5738947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1076.9583333333335" cy="849.530947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1086.9389045677851" cy="884.3522105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1023.8651115618661" cy="879.964" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1033.7222222222222" cy="863.4675789473685" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1051.9867216117216" cy="836.6507368421053" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1015.3996783685759" cy="814.7503157894737" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1053.6870437956204" cy="834.3753684210526" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1031.7057416267942" cy="833.6033684210527" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1022.2883828931863" cy="820.5606315789473" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1032.8313626126126" cy="821.8202105263158" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1076.703803902279" cy="846.9711578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1156.4087965461413" cy="856.9258947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1065.1984364960376" cy="823.282947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1081.7594343161527" cy="832.3031578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1140.313524590164" cy="852.3751578947368" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1075.2426660586716" cy="834.9848421052632" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="994.8904257878278" cy="848.4338947368421" r="3" fill="#b9c5c6" stroke="none" stroke-width="1"/>
+<circle cx="1080.1360856269112" cy="776.9223157894737" r="7" fill="#0f2080" stroke="#ffffff" stroke-width="2"/>
+<text x="1092.1360856269112" y="780.9223157894737" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f2080" text-anchor="start">Nurses</text>
+<text x="84" y="956" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#5e787a" text-anchor="start">Median monthly earnings in November, before tax, converted to full-time.</text>
+<text x="514" y="956" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" fill="#4b2fb0" text-anchor="start">How the figures are made · About the figures · Show the figures</text>
+<circle cx="1376" cy="266" r="17" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1376" y="272" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="506.6666666666667" cy="348" r="17" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="506.6666666666667" y="354" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="724.0" cy="454" r="17" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="724.0" y="460" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="1376" cy="454" r="17" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1376" y="460" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="488" cy="951" r="17" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="488" y="957" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="1440" y="180" width="420" height="806" rx="6" fill="#eff8fa" stroke="none" stroke-width="1"/>
+<text x="1468" y="230" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#274246" text-anchor="start">The selections in the dashboard</text>
+<circle cx="1485" cy="273" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="279" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="1514" y="280" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#1e3a3f" text-anchor="start">One selection controls everything</text>
+<text x="1514" y="308" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Search for an occupation. Key figures,</text>
+<text x="1514" y="332" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">lead text and both charts follow.</text>
+<circle cx="1485" cy="375" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="381" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="1514" y="382" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Key figures with a reference</text>
+<text x="1514" y="410" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Each figure is compared with all</text>
+<text x="1514" y="434" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">occupations. Icons from SSB.</text>
+<circle cx="1485" cy="477" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="483" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1514" y="484" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Point to read off</text>
+<text x="1514" y="512" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">NOK and ratio for each year, also</text>
+<text x="1514" y="536" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">with the keyboard.</text>
+<circle cx="1485" cy="579" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="585" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1514" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e3a3f" text-anchor="start">The occupation among all occupations</text>
+<text x="1514" y="614" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.1" font-weight="400" fill="#1e3a3f" text-anchor="start">302 occupations. The nearest point is</text>
+<text x="1514" y="638" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.1" font-weight="400" fill="#1e3a3f" text-anchor="start">selected, also where they are dense.</text>
+<circle cx="1485" cy="681" r="16" fill="#274246" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1485" y="687" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1514" y="688" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a3f" text-anchor="start">Explanation without scrolling</text>
+<text x="1514" y="716" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">Definitions, concept graphic and</text>
+<text x="1514" y="740" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3a3f" text-anchor="start">tables open in a dialogue.</text>
+<rect x="60" y="1030" width="30" height="20" rx="3" fill="#f1f1fe" stroke="#4b2fb0" stroke-width="1.5"/>
+<text x="100" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Selections</text>
+<rect x="211.252" y="1030" width="30" height="20" rx="3" fill="#c78800" stroke="#c78800" stroke-width="1.5"/>
+<text x="251.252" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Women</text>
+<rect x="345.26" y="1030" width="30" height="20" rx="3" fill="#1d9de2" stroke="#1d9de2" stroke-width="1.5"/>
+<text x="385.26" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Men</text>
+<rect x="462.26" y="1030" width="30" height="20" rx="3" fill="#0f2080" stroke="#0f2080" stroke-width="1.5"/>
+<text x="502.26" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">Selected occupation</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">November 2026 · Draft · Guide E · The lonnyrke prototype, figures from SSB table 11418</text>
+</svg>
